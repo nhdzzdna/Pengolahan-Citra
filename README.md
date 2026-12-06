@@ -10,7 +10,7 @@
 | Mata Kuliah | Pengolahan Citra |
 | Kelas | IF-C |
 | Kelompok | 1 (Satu) |
-| Nama Proyek | ImageLab |
+| Nama Proyek | Pikselia |
 
 **Anggota Kelompok:**
 
@@ -23,11 +23,11 @@
 
 ## 📌 Deskripsi Proyek
 
-ImageLab dikembangkan untuk mempermudah pengguna dalam memahami dan menerapkan berbagai teknik pengolahan citra digital melalui antarmuka yang interaktif.
+Pikselia dikembangkan untuk mempermudah pengguna dalam memahami dan menerapkan berbagai teknik pengolahan citra digital melalui antarmuka yang interaktif.
 
 Aplikasi ini memiliki tiga mode utama, yaitu pengolahan gambar, video, dan kamera. Pengguna dapat memilih operasi pengolahan citra, mengatur parameter yang tersedia, serta menggabungkan beberapa operasi ke dalam satu pipeline. Setiap hasil pemrosesan dapat dibandingkan dengan citra asli melalui tampilan visual dan analisis histogram.
 
-Selain menghasilkan citra yang telah diproses, ImageLab juga menyediakan informasi statistik seperti nilai minimum, maksimum, rata-rata, standar deviasi, Mean Squared Error (MSE), dan Peak Signal-to-Noise Ratio (PSNR) untuk membantu mengevaluasi perubahan yang terjadi pada citra.
+Selain menghasilkan citra yang telah diproses, Pikselia juga menyediakan informasi statistik seperti nilai minimum, maksimum, rata-rata, standar deviasi, Mean Squared Error (MSE), dan Peak Signal-to-Noise Ratio (PSNR) untuk membantu mengevaluasi perubahan yang terjadi pada citra.
 
 ---
 
@@ -79,7 +79,7 @@ Aplikasi juga memberikan deskripsi otomatis mengenai perubahan rata-rata intensi
 
 ## 🛠️ Jenis Operasi Pengolahan Citra
 
-ImageLab menyediakan berbagai operasi pengolahan citra yang dikelompokkan berdasarkan fungsinya.
+Pikselia menyediakan berbagai operasi pengolahan citra yang dikelompokkan berdasarkan fungsinya.
 
 ### 1. Penyesuaian Cahaya dan Warna
 
@@ -142,7 +142,7 @@ ImageLab menyediakan berbagai operasi pengolahan citra yang dikelompokkan berdas
 ## 📂 Struktur Proyek
 
 ```text
-ImageLab/
+Pikselia/
 │
 ├── app.py              # Aplikasi utama Streamlit
 ├── operations.py       # Implementasi operasi pengolahan citra
@@ -165,13 +165,13 @@ ImageLab/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/username/ImageLab.git
+git clone https://github.com/username/Pikselia.git
 ```
 
 Masuk ke direktori proyek:
 
 ```bash
-cd ImageLab
+cd Pengolahan-Citra
 ```
 
 ### 2. Buat Virtual Environment (Opsional)
@@ -223,7 +223,7 @@ http://localhost:8501
 ## 🚀 Panduan Penggunaan
 
 ### 1. Pengolahan Gambar
-1. Buka aplikasi ImageLab.
+1. Buka web Pikselia.
 2. Pilih tab **Gambar**.
 3. Unggah gambar yang ingin diproses.
 4. Pilih operasi pada sidebar.
@@ -258,7 +258,7 @@ http://localhost:8501
 
 ## 🔬 Metode Analisis
 
-ImageLab menggunakan beberapa pendekatan untuk menganalisis perubahan citra setelah proses pengolahan.
+Pikselia menggunakan beberapa pendekatan untuk menganalisis perubahan citra setelah proses pengolahan.
 
 ### Histogram
 Histogram digunakan untuk menggambarkan distribusi intensitas piksel pada citra. Aplikasi menghitung distribusi kanal Red, Green, Blue, dan Grayscale dengan rentang intensitas 0–255.
@@ -276,7 +276,7 @@ PSNR digunakan untuk mengukur perbedaan kualitas antara citra asli dan hasil pem
 
 ## 🎯 Tujuan Pengembangan
 
-Pengembangan ImageLab bertujuan untuk:
+Pengembangan Pikselia bertujuan untuk:
 
 1. Mengimplementasikan berbagai teknik pengolahan citra digital dalam satu aplikasi.
 2. Memberikan fasilitas pengolahan citra pada gambar, video, dan kamera secara langsung.
@@ -288,7 +288,7 @@ Pengembangan ImageLab bertujuan untuk:
 
 ## 👩‍💻 Pengembang
 
-ImageLab dikembangkan oleh mahasiswa Program Studi Informatika, kelas IF-C, Kelompok 1, sebagai pemenuhan proyek akhir mata kuliah Pengolahan Citra.
+Pikselia dikembangkan oleh mahasiswa Program Studi Informatika, kelas IF-C, Kelompok 1, sebagai pemenuhan proyek akhir mata kuliah Pengolahan Citra.
 
 **Kelompok 1 — IF-C**
 
@@ -300,7 +300,7 @@ ImageLab dikembangkan oleh mahasiswa Program Studi Informatika, kelas IF-C, Kelo
 ---
 
 <p align="center">
-  <b>ImageLab — Explore, Process, and Analyze Images.</b>
+  <b>Pikselia — Explore, Process, and Analyze Images.</b>
   <br>
   <i>Proyek Akhir Mata Kuliah Pengolahan Citra</i>
 </p>
