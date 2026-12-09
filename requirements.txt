@@ -4,7 +4,6 @@ pandas
 matplotlib
 Pillow
 opencv-python-headless
-tensorflow
 streamlit-webrtc
 av
 imageio
