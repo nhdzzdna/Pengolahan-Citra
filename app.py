@@ -447,7 +447,7 @@ def get_ice_servers():
         {"urls": "turn:global.relay.metered.ca:443", "username": user, "credential": cred},
         {"urls": "turns:global.relay.metered.ca:443?transport=tcp", "username": user, "credential": cred},
     ] + stun_google
-  yy
+
 # Bagian kamera sengaja diletakkan paling akhir karena mode langsung memakai loop.
 with tab_cam:
     mode = st.radio("Mode kamera", ["Ambil foto", "Langsung (real-time)"], horizontal=True)
