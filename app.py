@@ -433,7 +433,21 @@ class LiveProcessor(VideoProcessorBase):
         combined = np.ascontiguousarray(combined[:ch - ch % 2, :cw - cw % 2])
         return av.VideoFrame.from_ndarray(combined, format="rgb24")
 
-
+def get_ice_servers():
+    stun_google = [{"urls": ["stun:stun.l.google.com:19302"]}]
+    try:
+        user = st.secrets["TURN_USERNAME"]
+        cred = st.secrets["TURN_CREDENTIAL"]
+    except Exception:
+        return stun_google
+    return [
+        {"urls": "stun:stun.relay.metered.ca:80"},
+        {"urls": "turn:global.relay.metered.ca:80", "username": user, "credential": cred},
+        {"urls": "turn:global.relay.metered.ca:80?transport=tcp", "username": user, "credential": cred},
+        {"urls": "turn:global.relay.metered.ca:443", "username": user, "credential": cred},
+        {"urls": "turns:global.relay.metered.ca:443?transport=tcp", "username": user, "credential": cred},
+    ] + stun_google
+  yy
 # Bagian kamera sengaja diletakkan paling akhir karena mode langsung memakai loop.
 with tab_cam:
     mode = st.radio("Mode kamera", ["Ambil foto", "Langsung (real-time)"], horizontal=True)
@@ -457,7 +471,8 @@ with tab_cam:
             key="live",
             video_processor_factory=LiveProcessor,
             media_stream_constraints={"video": {"width": 640, "height": 480}, "audio": False},
-            rtc_configuration={"iceServers": [{"urls": ["stun:stun.l.google.com:19302"]}]},
+            rtc_configuration={"iceServers": get_ice_servers()},
+            async_processing=True,
         )
         # Setiap halaman dijalankan ulang, daftar operasi terbaru dikirim ke pengolah kamera.
         if ctx.video_processor:
